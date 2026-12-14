@@ -257,7 +257,7 @@ def remain_info():
         "daily_limit": daily_limit,
         "remaining": remaining,
         "used": used_count,
-        "reset_info": "3:30 AM BST"
+        "reset_info": "4:00 AM IST"
     }
     return jsonify(data)
 
